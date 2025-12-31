@@ -1,0 +1,7 @@
+langchain<1.0.0
+python-dotenv
+langchain-openai
+ipykernel
+beautifulsoup4
+langchain_community
+faiss-cpu
